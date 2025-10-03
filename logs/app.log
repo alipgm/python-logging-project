@@ -1,0 +1,276 @@
+2025-10-03 15:07:54,981 - DEBUG - This is a debug message
+2025-10-03 15:07:54,981 - INFO - This is an info message
+2025-10-03 15:07:54,982 - WARNING - This is a warning message
+2025-10-03 15:07:54,982 - ERROR - This is an error message
+2025-10-03 15:07:54,982 - CRITICAL - This is a critical message
+2025-10-03 15:07:54,985 - handlers_logger - DEBUG - This is a DEBUG message (file only)
+2025-10-03 15:07:54,985 - DEBUG - This is a DEBUG message (file only)
+2025-10-03 15:07:54,985 - handlers_logger - INFO - This is an INFO message (file and console)
+2025-10-03 15:07:54,985 - INFO - This is an INFO message (file and console)
+2025-10-03 15:07:54,987 - handlers_logger - WARNING - This is a WARNING message (file and console)
+2025-10-03 15:07:54,987 - WARNING - This is a WARNING message (file and console)
+2025-10-03 15:07:54,989 - handlers_logger - ERROR - This is an ERROR message (file and console)
+2025-10-03 15:07:54,989 - ERROR - This is an ERROR message (file and console)
+2025-10-03 15:07:54,992 - handlers_logger - CRITICAL - This is a CRITICAL message (file and console)
+2025-10-03 15:07:54,992 - CRITICAL - This is a CRITICAL message (file and console)
+2025-10-03 15:07:54,997 - DEBUG - Debug message with custom format
+2025-10-03 15:07:54,999 - INFO - Info message with custom format
+2025-10-03 15:07:55,005 - WARNING - Warning message with custom format
+2025-10-03 15:07:55,015 - DEBUG - Message with different formats
+2025-10-03 15:07:55,017 - INFO - Info message with different formats
+2025-10-03 15:07:55,029 - INFO - This is log message number 00
+2025-10-03 15:07:55,030 - INFO - This is log message number 01
+2025-10-03 15:07:55,030 - INFO - This is log message number 02
+2025-10-03 15:07:55,032 - INFO - This is log message number 03
+2025-10-03 15:07:55,032 - INFO - This is log message number 04
+2025-10-03 15:07:55,032 - INFO - This is log message number 05
+2025-10-03 15:07:55,032 - INFO - This is log message number 06
+2025-10-03 15:07:55,034 - INFO - This is log message number 07
+2025-10-03 15:07:55,035 - INFO - This is log message number 08
+2025-10-03 15:07:55,036 - INFO - This is log message number 09
+2025-10-03 15:07:55,046 - INFO - This is log message number 10
+2025-10-03 15:07:55,046 - INFO - This is log message number 11
+2025-10-03 15:07:55,047 - INFO - This is log message number 12
+2025-10-03 15:07:55,048 - INFO - This is log message number 13
+2025-10-03 15:07:55,048 - INFO - This is log message number 14
+2025-10-03 15:07:55,048 - INFO - This is log message number 15
+2025-10-03 15:07:55,054 - INFO - This is log message number 16
+2025-10-03 15:07:55,058 - INFO - This is log message number 17
+2025-10-03 15:07:55,060 - INFO - This is log message number 18
+2025-10-03 15:07:55,060 - INFO - This is log message number 19
+2025-10-03 15:07:55,060 - INFO - This is log message number 20
+2025-10-03 15:07:55,062 - INFO - This is log message number 21
+2025-10-03 15:07:55,062 - INFO - This is log message number 22
+2025-10-03 15:07:55,062 - INFO - This is log message number 23
+2025-10-03 15:07:55,065 - INFO - This is log message number 24
+2025-10-03 15:07:55,070 - INFO - This is log message number 25
+2025-10-03 15:07:55,071 - INFO - This is log message number 26
+2025-10-03 15:07:55,071 - INFO - This is log message number 27
+2025-10-03 15:07:55,071 - INFO - This is log message number 28
+2025-10-03 15:07:55,072 - INFO - This is log message number 29
+2025-10-03 15:07:55,072 - INFO - This is log message number 30
+2025-10-03 15:07:55,080 - INFO - This is log message number 31
+2025-10-03 15:07:55,080 - INFO - This is log message number 32
+2025-10-03 15:07:55,080 - INFO - This is log message number 33
+2025-10-03 15:07:55,081 - INFO - This is log message number 34
+2025-10-03 15:07:55,083 - INFO - This is log message number 35
+2025-10-03 15:07:55,084 - INFO - This is log message number 36
+2025-10-03 15:07:55,084 - INFO - This is log message number 37
+2025-10-03 15:07:55,085 - INFO - This is log message number 38
+2025-10-03 15:07:55,085 - INFO - This is log message number 39
+2025-10-03 15:07:55,089 - INFO - This is log message number 40
+2025-10-03 15:07:55,092 - INFO - This is log message number 41
+2025-10-03 15:07:55,101 - INFO - This is log message number 42
+2025-10-03 15:07:55,102 - INFO - This is log message number 43
+2025-10-03 15:07:55,102 - INFO - This is log message number 44
+2025-10-03 15:07:55,102 - INFO - This is log message number 45
+2025-10-03 15:07:55,135 - INFO - This is log message number 46
+2025-10-03 15:07:55,136 - INFO - This is log message number 47
+2025-10-03 15:07:55,136 - INFO - This is log message number 48
+2025-10-03 15:07:55,137 - INFO - This is log message number 49
+2025-10-03 15:07:55,153 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:07:55,164 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:07:55,167 - INFO - Processing data: test
+2025-10-03 15:07:55,168 - INFO - Processing data: very long data string
+2025-10-03 15:07:55,169 - WARNING - Data length is large
+2025-10-03 15:07:55,171 - INFO - User login successful
+2025-10-03 15:07:55,171 - WARNING - Unusual activity detected
+2025-10-03 15:07:55,171 - ERROR - Processing failed
+2025-10-03 15:08:22,460 - DEBUG - This is a debug message
+2025-10-03 15:08:22,460 - INFO - This is an info message
+2025-10-03 15:08:22,460 - WARNING - This is a warning message
+2025-10-03 15:08:22,460 - ERROR - This is an error message
+2025-10-03 15:08:22,461 - CRITICAL - This is a critical message
+2025-10-03 15:08:22,462 - handlers_logger - DEBUG - This is a DEBUG message (file only)
+2025-10-03 15:08:22,462 - DEBUG - This is a DEBUG message (file only)
+2025-10-03 15:08:22,463 - handlers_logger - INFO - This is an INFO message (file and console)
+2025-10-03 15:08:22,463 - INFO - This is an INFO message (file and console)
+2025-10-03 15:08:22,464 - handlers_logger - WARNING - This is a WARNING message (file and console)
+2025-10-03 15:08:22,464 - WARNING - This is a WARNING message (file and console)
+2025-10-03 15:08:22,465 - handlers_logger - ERROR - This is an ERROR message (file and console)
+2025-10-03 15:08:22,465 - ERROR - This is an ERROR message (file and console)
+2025-10-03 15:08:22,467 - handlers_logger - CRITICAL - This is a CRITICAL message (file and console)
+2025-10-03 15:08:22,467 - CRITICAL - This is a CRITICAL message (file and console)
+2025-10-03 15:08:22,470 - DEBUG - Debug message with custom format
+2025-10-03 15:08:22,471 - INFO - Info message with custom format
+2025-10-03 15:08:22,471 - WARNING - Warning message with custom format
+2025-10-03 15:08:22,484 - DEBUG - Message with different formats
+2025-10-03 15:08:22,486 - INFO - Info message with different formats
+2025-10-03 15:08:22,493 - INFO - This is log message number 00
+2025-10-03 15:08:22,494 - INFO - This is log message number 01
+2025-10-03 15:08:22,495 - INFO - This is log message number 02
+2025-10-03 15:08:22,496 - INFO - This is log message number 03
+2025-10-03 15:08:22,496 - INFO - This is log message number 04
+2025-10-03 15:08:22,498 - INFO - This is log message number 05
+2025-10-03 15:08:22,499 - INFO - This is log message number 06
+2025-10-03 15:08:22,499 - INFO - This is log message number 07
+2025-10-03 15:08:22,500 - INFO - This is log message number 08
+2025-10-03 15:08:22,500 - INFO - This is log message number 09
+2025-10-03 15:08:22,500 - INFO - This is log message number 10
+2025-10-03 15:08:22,508 - INFO - This is log message number 11
+2025-10-03 15:08:22,508 - INFO - This is log message number 12
+2025-10-03 15:08:22,508 - INFO - This is log message number 13
+2025-10-03 15:08:22,509 - INFO - This is log message number 14
+2025-10-03 15:08:22,509 - INFO - This is log message number 15
+2025-10-03 15:08:22,510 - INFO - This is log message number 16
+2025-10-03 15:08:22,510 - INFO - This is log message number 17
+2025-10-03 15:08:22,511 - INFO - This is log message number 18
+2025-10-03 15:08:22,512 - INFO - This is log message number 19
+2025-10-03 15:08:22,513 - INFO - This is log message number 20
+2025-10-03 15:08:22,514 - INFO - This is log message number 21
+2025-10-03 15:08:22,514 - INFO - This is log message number 22
+2025-10-03 15:08:22,515 - INFO - This is log message number 23
+2025-10-03 15:08:22,515 - INFO - This is log message number 24
+2025-10-03 15:08:22,515 - INFO - This is log message number 25
+2025-10-03 15:08:22,521 - INFO - This is log message number 26
+2025-10-03 15:08:22,521 - INFO - This is log message number 27
+2025-10-03 15:08:22,521 - INFO - This is log message number 28
+2025-10-03 15:08:22,522 - INFO - This is log message number 29
+2025-10-03 15:08:22,523 - INFO - This is log message number 30
+2025-10-03 15:08:22,524 - INFO - This is log message number 31
+2025-10-03 15:08:22,525 - INFO - This is log message number 32
+2025-10-03 15:08:22,526 - INFO - This is log message number 33
+2025-10-03 15:08:22,526 - INFO - This is log message number 34
+2025-10-03 15:08:22,528 - INFO - This is log message number 35
+2025-10-03 15:08:22,529 - INFO - This is log message number 36
+2025-10-03 15:08:22,529 - INFO - This is log message number 37
+2025-10-03 15:08:22,530 - INFO - This is log message number 38
+2025-10-03 15:08:22,530 - INFO - This is log message number 39
+2025-10-03 15:08:22,530 - INFO - This is log message number 40
+2025-10-03 15:08:22,536 - INFO - This is log message number 41
+2025-10-03 15:08:22,537 - INFO - This is log message number 42
+2025-10-03 15:08:22,538 - INFO - This is log message number 43
+2025-10-03 15:08:22,540 - INFO - This is log message number 44
+2025-10-03 15:08:22,541 - INFO - This is log message number 45
+2025-10-03 15:08:22,541 - INFO - This is log message number 46
+2025-10-03 15:08:22,542 - INFO - This is log message number 47
+2025-10-03 15:08:22,542 - INFO - This is log message number 48
+2025-10-03 15:08:22,542 - INFO - This is log message number 49
+2025-10-03 15:08:22,551 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:08:22,567 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:08:22,569 - INFO - Processing data: test
+2025-10-03 15:08:22,570 - INFO - Processing data: very long data string
+2025-10-03 15:08:22,570 - WARNING - Data length is large
+2025-10-03 15:08:22,571 - INFO - User login successful
+2025-10-03 15:08:22,571 - WARNING - Unusual activity detected
+2025-10-03 15:08:22,571 - ERROR - Processing failed
+2025-10-03 15:10:01,949 - DEBUG - This is a debug message
+2025-10-03 15:10:01,950 - INFO - This is an info message
+2025-10-03 15:10:01,950 - WARNING - This is a warning message
+2025-10-03 15:10:01,950 - ERROR - This is an error message
+2025-10-03 15:10:01,950 - CRITICAL - This is a critical message
+2025-10-03 15:10:01,952 - handlers_logger - DEBUG - This is a DEBUG message (file only)
+2025-10-03 15:10:01,952 - DEBUG - This is a DEBUG message (file only)
+2025-10-03 15:10:01,952 - handlers_logger - INFO - This is an INFO message (file and console)
+2025-10-03 15:10:01,952 - INFO - This is an INFO message (file and console)
+2025-10-03 15:10:01,952 - handlers_logger - WARNING - This is a WARNING message (file and console)
+2025-10-03 15:10:01,952 - WARNING - This is a WARNING message (file and console)
+2025-10-03 15:10:01,953 - handlers_logger - ERROR - This is an ERROR message (file and console)
+2025-10-03 15:10:01,953 - ERROR - This is an ERROR message (file and console)
+2025-10-03 15:10:01,954 - handlers_logger - CRITICAL - This is a CRITICAL message (file and console)
+2025-10-03 15:10:01,954 - CRITICAL - This is a CRITICAL message (file and console)
+2025-10-03 15:10:01,959 - DEBUG - Debug message with custom format
+2025-10-03 15:10:01,959 - INFO - Info message with custom format
+2025-10-03 15:10:01,960 - WARNING - Warning message with custom format
+2025-10-03 15:10:01,962 - DEBUG - Message with different formats
+2025-10-03 15:10:01,963 - INFO - Info message with different formats
+2025-10-03 15:10:01,968 - INFO - This is log message number 00
+2025-10-03 15:10:01,969 - INFO - This is log message number 01
+2025-10-03 15:10:01,969 - INFO - This is log message number 02
+2025-10-03 15:10:01,970 - INFO - This is log message number 03
+2025-10-03 15:10:01,970 - INFO - This is log message number 04
+2025-10-03 15:10:01,970 - INFO - This is log message number 05
+2025-10-03 15:10:01,981 - INFO - This is log message number 06
+2025-10-03 15:10:01,981 - INFO - This is log message number 07
+2025-10-03 15:10:01,981 - INFO - This is log message number 08
+2025-10-03 15:10:01,982 - INFO - This is log message number 09
+2025-10-03 15:10:01,984 - INFO - This is log message number 10
+2025-10-03 15:10:01,984 - INFO - This is log message number 11
+2025-10-03 15:10:01,986 - INFO - This is log message number 12
+2025-10-03 15:10:01,987 - INFO - This is log message number 13
+2025-10-03 15:10:01,988 - INFO - This is log message number 14
+2025-10-03 15:10:01,995 - INFO - This is log message number 15
+2025-10-03 15:10:01,996 - INFO - This is log message number 16
+2025-10-03 15:10:01,996 - INFO - This is log message number 17
+2025-10-03 15:10:01,997 - INFO - This is log message number 18
+2025-10-03 15:10:01,997 - INFO - This is log message number 19
+2025-10-03 15:10:01,997 - INFO - This is log message number 20
+2025-10-03 15:10:02,009 - INFO - This is log message number 21
+2025-10-03 15:10:02,010 - INFO - This is log message number 22
+2025-10-03 15:10:02,010 - INFO - This is log message number 23
+2025-10-03 15:10:02,011 - INFO - This is log message number 24
+2025-10-03 15:10:02,011 - INFO - This is log message number 25
+2025-10-03 15:10:02,011 - INFO - This is log message number 26
+2025-10-03 15:10:02,012 - INFO - This is log message number 27
+2025-10-03 15:10:02,013 - INFO - This is log message number 28
+2025-10-03 15:10:02,014 - INFO - This is log message number 29
+2025-10-03 15:10:02,016 - INFO - This is log message number 30
+2025-10-03 15:10:02,016 - INFO - This is log message number 31
+2025-10-03 15:10:02,016 - INFO - This is log message number 32
+2025-10-03 15:10:02,017 - INFO - This is log message number 33
+2025-10-03 15:10:02,017 - INFO - This is log message number 34
+2025-10-03 15:10:02,018 - INFO - This is log message number 35
+2025-10-03 15:10:02,026 - INFO - This is log message number 36
+2025-10-03 15:10:02,028 - INFO - This is log message number 37
+2025-10-03 15:10:02,028 - INFO - This is log message number 38
+2025-10-03 15:10:02,028 - INFO - This is log message number 39
+2025-10-03 15:10:02,028 - INFO - This is log message number 40
+2025-10-03 15:10:02,029 - INFO - This is log message number 41
+2025-10-03 15:10:02,029 - INFO - This is log message number 42
+2025-10-03 15:10:02,029 - INFO - This is log message number 43
+2025-10-03 15:10:02,030 - INFO - This is log message number 44
+2025-10-03 15:10:02,031 - INFO - This is log message number 45
+2025-10-03 15:10:02,031 - INFO - This is log message number 46
+2025-10-03 15:10:02,032 - INFO - This is log message number 47
+2025-10-03 15:10:02,032 - INFO - This is log message number 48
+2025-10-03 15:10:02,032 - INFO - This is log message number 49
+2025-10-03 15:10:02,040 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:10:02,058 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:10:02,062 - INFO - Processing data: test
+2025-10-03 15:10:02,063 - INFO - Processing data: very long data string
+2025-10-03 15:10:02,063 - WARNING - Data length is large
+2025-10-03 15:10:02,065 - INFO - User login successful
+2025-10-03 15:10:02,066 - WARNING - Unusual activity detected
+2025-10-03 15:10:02,066 - ERROR - Processing failed

@@ -1,0 +1,3 @@
+2025-10-03 15:19:20,614 - INFO - Log message 07 - This should trigger file rotation
+2025-10-03 15:19:20,623 - INFO - Log message 08 - This should trigger file rotation
+2025-10-03 15:19:20,623 - INFO - Log message 09 - This should trigger file rotation

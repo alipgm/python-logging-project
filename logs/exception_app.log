@@ -1,0 +1,96 @@
+2025-10-03 15:07:55,153 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:07:55,164 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:08:22,551 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:08:22,567 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:10:02,040 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:10:02,058 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:14:50,480 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:14:50,489 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:17:22,322 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:17:22,344 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:19:20,630 - ERROR - An exception occurred during risky operation
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero
+2025-10-03 15:19:20,648 - ERROR - Exception occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 21, in log_exception
+    risky_operation()
+  File "c:\Users\Admin\Desktop\New folder\src\assignments\exceptions.py", line 18, in risky_operation
+    return 1 / 0
+           ~~^~~
+ZeroDivisionError: division by zero

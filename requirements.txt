@@ -1,0 +1,6 @@
+python>=3.7
+
+pytest>=6.0
+pytest-cov>=2.0
+
+flask>=2.0

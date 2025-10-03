@@ -1,0 +1,14 @@
+2025-10-03 15:04:00,950 - multi_format_logger - DEBUG - logger_with_different_formats:53 - Message with different formats
+2025-10-03 15:04:00,956 - multi_format_logger - INFO - logger_with_different_formats:54 - Info message with different formats
+2025-10-03 15:07:55,015 - multi_format_logger - DEBUG - logger_with_different_formats:53 - Message with different formats
+2025-10-03 15:07:55,017 - multi_format_logger - INFO - logger_with_different_formats:54 - Info message with different formats
+2025-10-03 15:08:22,484 - multi_format_logger - DEBUG - logger_with_different_formats:53 - Message with different formats
+2025-10-03 15:08:22,486 - multi_format_logger - INFO - logger_with_different_formats:54 - Info message with different formats
+2025-10-03 15:10:01,962 - multi_format_logger - DEBUG - logger_with_different_formats:53 - Message with different formats
+2025-10-03 15:10:01,963 - multi_format_logger - INFO - logger_with_different_formats:54 - Info message with different formats
+2025-10-03 15:14:50,358 - multi_format_logger - DEBUG - logger_with_different_formats:60 - Message with different formats
+2025-10-03 15:14:50,360 - multi_format_logger - INFO - logger_with_different_formats:61 - Info message with different formats
+2025-10-03 15:17:22,287 - multi_format_logger - DEBUG - logger_with_different_formats:60 - Message with different formats
+2025-10-03 15:17:22,288 - multi_format_logger - INFO - logger_with_different_formats:61 - Info message with different formats
+2025-10-03 15:19:20,590 - multi_format_logger - DEBUG - logger_with_different_formats:60 - Message with different formats
+2025-10-03 15:19:20,597 - multi_format_logger - INFO - logger_with_different_formats:61 - Info message with different formats

@@ -1,0 +1,44 @@
+2025-10-03 15:04:45,615 - assignments.dict_config - DEBUG - configure_logging_with_dict:54 - Debug message from dict config
+2025-10-03 15:04:45,617 - assignments.dict_config - INFO - configure_logging_with_dict:55 - Info message from dict config
+2025-10-03 15:04:45,619 - assignments.dict_config - WARNING - configure_logging_with_dict:56 - Warning message from dict config
+2025-10-03 15:04:45,621 - special - WARNING - configure_logging_with_dict:59 - Special warning message
+2025-10-03 15:04:45,621 - __main__ - INFO - main:22 - Application started
+2025-10-03 15:04:45,627 - __main__ - DEBUG - main:26 - Loading configuration
+2025-10-03 15:04:45,629 - __main__ - INFO - main:29 - Processing data
+2025-10-03 15:04:45,630 - __main__ - DEBUG - main:33 - Calculated total: 15
+2025-10-03 15:04:45,630 - __main__ - WARNING - main:36 - Total exceeds normal range
+2025-10-03 15:04:45,632 - __main__ - INFO - main:38 - Application completed successfully
+2025-10-03 15:04:57,101 - assignments.dict_config - DEBUG - configure_logging_with_dict:54 - Debug message from dict config
+2025-10-03 15:04:57,101 - assignments.dict_config - INFO - configure_logging_with_dict:55 - Info message from dict config
+2025-10-03 15:04:57,102 - assignments.dict_config - WARNING - configure_logging_with_dict:56 - Warning message from dict config
+2025-10-03 15:04:57,102 - special - WARNING - configure_logging_with_dict:59 - Special warning message
+2025-10-03 15:04:57,102 - __main__ - INFO - main:22 - Application started
+2025-10-03 15:04:57,103 - __main__ - DEBUG - main:26 - Loading configuration
+2025-10-03 15:04:57,103 - __main__ - INFO - main:29 - Processing data
+2025-10-03 15:04:57,104 - __main__ - DEBUG - main:33 - Calculated total: 15
+2025-10-03 15:04:57,104 - __main__ - WARNING - main:36 - Total exceeds normal range
+2025-10-03 15:04:57,104 - __main__ - INFO - main:38 - Application completed successfully
+2025-10-03 15:07:55,199 - src.assignments.dict_config - DEBUG - configure_logging_with_dict:54 - Debug message from dict config
+2025-10-03 15:07:55,199 - src.assignments.dict_config - INFO - configure_logging_with_dict:55 - Info message from dict config
+2025-10-03 15:07:55,215 - src.assignments.dict_config - WARNING - configure_logging_with_dict:56 - Warning message from dict config
+2025-10-03 15:07:55,222 - special - WARNING - configure_logging_with_dict:59 - Special warning message
+2025-10-03 15:08:22,578 - src.assignments.dict_config - DEBUG - configure_logging_with_dict:54 - Debug message from dict config
+2025-10-03 15:08:22,579 - src.assignments.dict_config - INFO - configure_logging_with_dict:55 - Info message from dict config
+2025-10-03 15:08:22,583 - src.assignments.dict_config - WARNING - configure_logging_with_dict:56 - Warning message from dict config
+2025-10-03 15:08:22,584 - special - WARNING - configure_logging_with_dict:59 - Special warning message
+2025-10-03 15:10:02,072 - src.assignments.dict_config - DEBUG - configure_logging_with_dict:54 - Debug message from dict config
+2025-10-03 15:10:02,072 - src.assignments.dict_config - INFO - configure_logging_with_dict:55 - Info message from dict config
+2025-10-03 15:10:02,079 - src.assignments.dict_config - WARNING - configure_logging_with_dict:56 - Warning message from dict config
+2025-10-03 15:10:02,088 - special - WARNING - configure_logging_with_dict:59 - Special warning message
+2025-10-03 15:14:50,511 - src.assignments.dict_config - DEBUG - configure_logging_with_dict:54 - Debug message from dict config
+2025-10-03 15:14:50,511 - src.assignments.dict_config - INFO - configure_logging_with_dict:55 - Info message from dict config
+2025-10-03 15:14:50,513 - src.assignments.dict_config - WARNING - configure_logging_with_dict:56 - Warning message from dict config
+2025-10-03 15:14:50,515 - special - WARNING - configure_logging_with_dict:59 - Special warning message
+2025-10-03 15:17:22,370 - src.assignments.dict_config - DEBUG - configure_logging_with_dict:54 - Debug message from dict config
+2025-10-03 15:17:22,371 - src.assignments.dict_config - INFO - configure_logging_with_dict:55 - Info message from dict config
+2025-10-03 15:17:22,373 - src.assignments.dict_config - WARNING - configure_logging_with_dict:56 - Warning message from dict config
+2025-10-03 15:17:22,375 - special - WARNING - configure_logging_with_dict:59 - Special warning message
+2025-10-03 15:19:21,284 - src.assignments.dict_config - DEBUG - configure_logging_with_dict:54 - Debug message from dict config
+2025-10-03 15:19:21,284 - src.assignments.dict_config - INFO - configure_logging_with_dict:55 - Info message from dict config
+2025-10-03 15:19:21,317 - src.assignments.dict_config - WARNING - configure_logging_with_dict:56 - Warning message from dict config
+2025-10-03 15:19:21,320 - special - WARNING - configure_logging_with_dict:59 - Special warning message
